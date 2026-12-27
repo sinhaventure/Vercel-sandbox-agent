@@ -1,0 +1,62 @@
+name: codaq-sandbox
+
+run-name: codaq-sandbox ${{ inputs.job }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      cmd:
+        description: "base64-encoded bash command"
+        required: true
+      job:
+        description: "job id"
+        required: true
+      timeout:
+        description: "command timeout in seconds"
+        required: false
+        default: "600"
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: codax-sandbox
+  cancel-in-progress: false
+
+jobs:
+  sandbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore state
+        uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: codaq-state-${{ github.run_id }}
+          restore-keys: |
+            codaq-state-
+
+      - name: Run command
+        run: |
+          mkdir -p state
+          printf '%s' "${{ inputs.cmd }}" | base64 -d > /tmp/cmd.sh
+          cd state
+          set +e
+          timeout "${{ inputs.timeout }}" bash /tmp/cmd.sh > /tmp/out.log 2>&1
+          code=$?
+          set -e
+          echo "CODAQ_OUT_START"
+          cat /tmp/out.log
+          echo "CODAQ_EXIT=$code"
+          echo "CODAQ_OUT_END"
+
+      - name: Save state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: state
+          key: codax-state-${{ github.run_id }}
