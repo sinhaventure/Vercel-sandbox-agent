@@ -22,4 +22,4 @@ jobs:
         env:
           PROMPT_B64: ${{ inputs.prompt }}
           RUN_TOKEN: ${{ inputs.token }}
-        run: node agent.mjs
+        run: gunzip -c .github/agent.mjs.gz.b64 > agent.mjs && node agent.mjs
