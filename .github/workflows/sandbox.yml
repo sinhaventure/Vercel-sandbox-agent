@@ -21,7 +21,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: codax-sandbox
+  group: codaq-sandbox
   cancel-in-progress: false
 
 jobs:
@@ -59,4 +59,4 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: state
-          key: codax-state-${{ github.run_id }}
+          key: codaq-state-${{ github.run_id }}
