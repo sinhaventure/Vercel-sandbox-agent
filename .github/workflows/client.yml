@@ -1,0 +1,25 @@
+name: codaq-client
+
+run-name: codaq-client ${{ inputs.job }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: "base64 JSON body for Codaq stream"
+        required: true
+      job:
+        required: true
+
+jobs:
+  client:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Call Codaq
+        run: |
+          printf '%s' "${{ inputs.prompt }}" | base64 -d > /tmp/body.json
+          curl -sN --max-time 7000 -X POST https://codaq-assistant.kovik.online/api/codax/stream -H 'content-type: application/json' --data-binary @/tmp/body.json > /tmp/stream.txt
+          echo STREAM_DONE
+          wc -c /tmp/stream.txt
+          cat /tmp/stream.txt
