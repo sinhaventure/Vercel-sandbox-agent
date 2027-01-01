@@ -1,8 +1,8 @@
     • coffee shops in Patna
 ▶ Creating job: 1 keyword(s) @ 25.5941,85.1376 depth=2
-  job id: 2a437a71-b0a5-4f91-b867-d8a7161c2cfd
+  job id: 929abe25-d11d-4fbc-afe8-67e0c17caeb5
 ▶ Polling (up to ~12 min)…
-  status: working    (attempt 1, keyword 1/1, 0 places, 0%)  status: working    (attempt 2, keyword 1/1, 0 places, 0%)  status: working    (attempt 3, keyword 1/1, 0 places, 0%)  status: working    (attempt 4, keyword 1/1, 0 places, 0%)  status: working    (attempt 5, keyword 1/1, 0 places, 0%)  status: working    (attempt 6, keyword 1/1, 0 places, 0%)  status: working    (attempt 7, keyword 1/1, 0 places, 0%)  status: working    (attempt 8, keyword 1/1, 0 places, 0%)  status: working    (attempt 9, keyword 1/1, 0 places, 0%)  status: working    (attempt 10, keyword 1/1, 0 places, 0%)  status: working    (attempt 11, keyword 1/1, 20 places, 50%)  status: working    (attempt 12, keyword 1/1, 20 places, 50%)  status: working    (attempt 13, keyword 1/1, 20 places, 50%)  status: working    (attempt 14, checking websites, 40 places, 100%)  status: ok         (attempt 15)
+  status: working    (attempt 1, keyword 1/1, 0 places, 0%)  status: working    (attempt 2, keyword 1/1, 0 places, 0%)  status: working    (attempt 3, keyword 1/1, 0 places, 0%)  status: working    (attempt 4, keyword 1/1, 0 places, 0%)  status: working    (attempt 5, keyword 1/1, 0 places, 0%)  status: working    (attempt 6, keyword 1/1, 0 places, 0%)  status: working    (attempt 7, keyword 1/1, 0 places, 0%)  status: working    (attempt 8, keyword 1/1, 0 places, 0%)  status: working    (attempt 9, keyword 1/1, 0 places, 0%)  status: working    (attempt 10, keyword 1/1, 20 places, 50%)  status: working    (attempt 11, keyword 1/1, 20 places, 50%)  status: working    (attempt 12, keyword 1/1, 20 places, 50%)  status: working    (attempt 13, checking websites, 40 places, 100%)  status: ok         (attempt 14)
 ✓ Done — 40 businesses (fields: title, phone, emails, website, category, address, review_rating, review_count, then instagram, facebook, linkedin, tiktok, youtube, x).
 ▶ Emails: checking each business website (homepage, then contact and about pages, 16 at a time)…
   emails: 1/14 checked  emails: 2/14 checked  emails: 3/14 checked  emails: 4/14 checked  emails: 5/14 checked  emails: 6/14 checked  emails: 7/14 checked  emails: 8/14 checked  emails: 9/14 checked  emails: 10/14 checked  emails: 11/14 checked  emails: 12/14 checked  emails: 13/14 checked  emails: 14/14 checked
@@ -16,4 +16,4 @@
   tech: 1/14 checked  tech: 2/14 checked  tech: 3/14 checked  tech: 4/14 checked  tech: 5/14 checked  tech: 6/14 checked  tech: 7/14 checked  tech: 8/14 checked  tech: 9/14 checked  tech: 10/14 checked  tech: 11/14 checked  tech: 12/14 checked  tech: 13/14 checked  tech: 14/14 checked
   1 website(s) skipped: they show neither the listing's phone nor its trade, so they are likely another business's site
   Meta Pixel or Google Ads tag on 0/40 websites; rows sorted by intent_score (highest first)
-  saved → /home/runner/work/Vercel-sandbox-agent/Vercel-sandbox-agent/kit/results-2a437a71.csv  (opens in Excel or Google Sheets)
+  saved → /home/runner/work/Vercel-sandbox-agent/Vercel-sandbox-agent/kit/results-929abe25.csv  (opens in Excel or Google Sheets)
