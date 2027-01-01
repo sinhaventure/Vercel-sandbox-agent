@@ -1,0 +1,20 @@
+name: Kovik opengtm
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  opengtm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git clone --depth 1 https://github.com/debpalash/OpenGTM.git gtm
+          mkdir -p jobs/out
+          cd gtm && docker compose up -d
+          sleep 60
+          curl -s -m 30 http://localhost:4321/try/ > ../jobs/out/opengtm.html || true
+          curl -s -m 30 http://localhost:3000/api/health > ../jobs/out/opengtm-api.txt || true
+      - run: |
+          git add jobs/out && git -c user.name=k -c user.email=k@x commit -m opengtm || true
+          git pull --rebase origin main || true
+          git push
