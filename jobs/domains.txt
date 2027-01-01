@@ -1,0 +1,4 @@
+# Kovik audit jobs — ek line me ek domain
+# Yahan wo websites daalo jinka contact data nikalna hai
+example.com
+stripe.com
