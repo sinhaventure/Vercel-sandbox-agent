@@ -1,0 +1,27 @@
+[maps] opening: https://www.google.com/maps/search/dentist+in+Patna?hl=en
+[maps] cards so far: 10
+[maps] collected 10 listings
+[maps] 1/10 Apollo Dental Care | +91 98350 81455 | https://apollodentalcare.in/
+[maps] 2/10 Dental Comfort Zone Dental Clinic Patna for Implan | +91 62008 24485 | http://patnadentalcare.com/
+[maps] 3/10 Dr. Aishwarya, B.D.S., M.D.S. (Gold Medalist) | +91 63078 37576 | https://bestdentistinpatna.com/
+[maps] 4/10 KRISHNA DENTAL (TM) -DR. RAHUL KUMAR | +91 82105 08110 | https://krishna-dental-tm.grexa.site/
+[maps] 5/10 The Teeth Doctor | +91 90977 33005 | https://theteethdoctor.co.in/
+[maps] 6/10 Jay Dental Care | +91 95768 17647 | https://www.jaydentalcare.com/
+[maps] 7/10 Magadh Oro Dental - Implant & Orthodontic Clinic | +91 97989 99722 | https://magadhorodental.com/
+[maps] 8/10 The Tooth Doctors | +91 96080 54321 | https://www.thetoothdoctors.org/
+[maps] 9/10 Earth Dental Hospital | +91 91893 43554 | https://earthdental.org/
+[maps] 10/10 Shiv Prabha (Vivan) Dental clinic | +91 95250 86506 | NO WEBSITE
+[out] raw listings saved: leads_google_maps_dentist_in_patna_20270101_1835_raw.json
+[verify] checking 10 websites / emails ...
+[verify] 1/10 The Teeth Doctor | down | -
+[verify] 2/10 Jay Dental Care | 200 | -
+[verify] 3/10 Dental Comfort Zone Dental Clinic Patna for I | 200 | dcz.patna@gmail.com
+[verify] 4/10 Magadh Oro Dental - Implant & Orthodontic Cli | 200 | magadhorodentalpatna@gmail.com
+[verify] 5/10 Shiv Prabha (Vivan) Dental clinic | none | -
+[verify] 6/10 KRISHNA DENTAL (TM) -DR. RAHUL KUMAR | 200 | -
+[verify] 7/10 Dr. Aishwarya, B.D.S., M.D.S. (Gold Medalist) | 200 | smile@bestdentistinpatna.com
+[verify] 8/10 Apollo Dental Care | 200 | info@apollodentalcare.in
+[verify] 9/10 Earth Dental Hospital | 200 | info@earthdental.org
+[verify] 10/10 The Tooth Doctors | 200 | info@thetoothdoctors.org
+[out] CSV: leads_google_maps_dentist_in_patna_20270101_1835.csv  (10 leads)
+[done] verified: 10 | HOT: 1 | no real website: 1
