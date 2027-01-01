@@ -1,0 +1,21 @@
+name: Kovik sellbird
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  sellbird:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          git clone --depth 1 https://github.com/ethanplusai/sellbird.git sb
+          pip install -e ./sb
+          mkdir -p jobs/out
+          sellbird discover > jobs/out/sellbird.txt 2>&1 || true
+      - run: |
+          git add jobs/out && git -c user.name=k -c user.email=k@x commit -m sellbird || true
+          git pull --rebase origin main || true
+          git push
