@@ -16,7 +16,8 @@ jobs:
           cd kit
           python3 scripts/engine.py start
           python3 scripts/scrape.py "coffee shops in Patna" 25.5941 85.1376 --depth 2 --tech > ../jobs/out/maps-kit.txt 2>&1 || true
-          cp results-*.csv ../jobs/out/ 2>/dev/null || true
+          cp results-*.csv ../jobs/out/ || true
+          cp results-*.csv ../jobs/out/maps-kit-latest.csv || true
           python3 scripts/engine.py stop || true
       - run: |
           git config user.name kovik-bot
