@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "domain": "example.com",
+      "inputDomain": "example.com",
+      "finalUrl": "https://example.com/",
+      "status": "enriched",
+      "charged": false,
+      "charge_limit_reached": false,
+      "companyName": "Example Domain",
+      "roleEmails": [],
+      "personalEmails": [],
+      "redactedPersonalEmailCount": 0,
+      "phones": [],
+      "socialLinks": {},
+      "techStack": [
+        "Cloudflare"
+      ],
+      "dnsSignals": {
+        "dohVerified": true,
+        "dohProvider": "dns.google",
+        "nxdomain": false,
+        "hasMx": false,
+        "mxHosts": [],
+        "emailProvider": "none",
+        "spfRecord": "v=spf1 -all",
+        "dmarcPolicy": "reject",
+        "dnsTxtTechSignals": []
+      },
+      "buyingSignals": {
+        "isHiring": false,
+        "detectedAtsBoardUrl": null,
+        "atsProvider": null,
+        "isShopifyStore": false,
+        "hasLlmsTxt": false,
+        "hasSecurityTxt": false,
+        "hasSpf": true,
+        "hasDmarc": true
+      },
+      "pagesCrawled": 1,
+      "crawledUrls": [
+        "https://example.com/"
+      ],
+      "robotsSkippedUrls": [],
+      "elapsedSecs": 0.838,
+      "error": null
+    },
+    {
+      "domain": "stripe.com",
+      "inputDomain": "stripe.com",
+      "finalUrl": "https://stripe.com/",
+      "status": "enriched",
+      "charged": false,
+      "charge_limit_reached": false,
+      "companyName": "Stripe",
+      "roleEmails": [],
+      "personalEmails": [],
+      "redactedPersonalEmailCount": 0,
+      "phones": [
+        "+1 888 926 2289"
+      ],
+      "socialLinks": {
+        "x": [
+          "https://x.com/stripe"
+        ],
+        "youtube": [
+          "https://youtube.com/@stripe",
+          "https://youtube.com/@StripeDev"
+        ],
+        "linkedin": [
+          "https://linkedin.com/company/stripe"
+        ],
+        "github": [
+          "https://github.com/stripe"
+        ]
+      },
+      "techStack": [
+        "Nginx",
+        "Stripe",
+        "Google Workspace",
+        "Microsoft 365",
+        "Atlassian",
+        "Notion",
+        "Linear",
+        "DocuSign",
+        "OpenAI"
+      ],
+      "dnsSignals": {
+        "dohVerified": true,
+        "dohProvider": "dns.google",
+        "nxdomain": false,
+        "hasMx": true,
+        "mxHosts": [
+          "aspmx.l.google.com",
+          "alt1.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com",
+          "aspmx2.googlemail.com",
+          "aspmx3.googlemail.com"
+        ],
+        "emailProvider": "google_workspace",
+        "spfRecord": "v=spf1 ip4:198.2.180.60/32 ip4:13.111.2.227/32 include:spf1.stripe.com include:greenhouse-outbound-mail.stripe.com include:_spf.qualtrics.com ~all",
+        "dmarcPolicy": "reject",
+        "dnsTxtTechSignals": [
+          "google-site-verification",
+          "linear-domain-verification",
+          "microsoft-domain-verification",
+          "postman-domain-verification",
+          "openai-domain-verification",
+          "notion-domain-verification",
+          "docusign-verification",
+          "atlassian-domain-verification",
+          "apple-domain-verification",
+          "facebook-domain-verification",
+          "stripe-verification"
+        ]
+      },
+      "buyingSignals": {
+        "isHiring": false,
+        "detectedAtsBoardUrl": null,
+        "atsProvider": null,
+        "isShopifyStore": false,
+        "hasLlmsTxt": true,
+        "hasSecurityTxt": true,
+        "hasSpf": true,
+        "hasDmarc": true
+      },
+      "pagesCrawled": 4,
+      "crawledUrls": [
+        "https://stripe.com/",
+        "https://stripe.com/contact/sales",
+        "https://stripe.com/.well-known/security.txt",
+        "https://stripe.com/llms.txt"
+      ],
+      "robotsSkippedUrls": [],
+      "elapsedSecs": 1.253,
+      "error": null
+    }
+  ],
+  "items_count": 2
+}
