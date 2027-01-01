@@ -1,0 +1,24 @@
+name: Kovik enricher
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 3 * * *"
+permissions:
+  contents: write
+jobs:
+  enricher:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          git clone --depth 1 https://github.com/tuan10208-prog/b2b-domain-lead-enricher-mcp.git enr
+          pip install -r enr/requirements.txt
+          mkdir -p jobs/out
+          cd enr && python -m src.main $(grep -v '^#' ../jobs/domains.txt | tr '\n' ' ') > ../jobs/out/enricher.txt 2>&1 || true
+      - run: |
+          git add jobs/out
+          git commit -m "enricher output" || true
+          git push
