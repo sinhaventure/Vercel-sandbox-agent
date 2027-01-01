@@ -17,6 +17,8 @@ jobs:
           mkdir -p jobs/out
           cd kl && python maps_leads.py "dentist" --location "Patna" --max 10 > ../jobs/out/maps-lead.txt 2>&1 || true
       - run: |
+          git config user.name kovik-bot
+          git config user.email bot@users.noreply.github.com
           git add jobs/out
           git commit -m "maps lead output" || true
           git push
