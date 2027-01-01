@@ -1,0 +1,20 @@
+name: Kovik reacher
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  reacher:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          docker run -d -p 8080:8080 --name rc reacherhq/backend:latest
+          sleep 20
+          mkdir -p jobs/out
+          for e in $(grep -oe '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}' jobs/out/contacts.json | sort -u | head -20); do
+            curl -s -X POST http://localhost:8080/v0/check_email -H 'content-type: application/json' -d "{\"to_email\":\"$e\"}" | jq -c --arg e "$e" '{email:$e,result:.}' >> jobs/out/verified.jsonl
+          done
+      - run: |
+          git add jobs/out && git -c user.name=k -c user.email=k@x commit -m reacher || true
+          git pull --rebase origin main || true
+          git push
