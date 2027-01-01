@@ -1,0 +1,22 @@
+name: Kovik fire-enrich
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fireenrich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          git clone --depth 1 https://github.com/firecrawl/fire-enrich.git fe
+          mkdir -p jobs/out
+          cd fe && npm ci --no-audit --no-fund
+          (npm run dev > ../jobs/out/fire-enrich.txt 2>&1 &) ; sleep 30
+          curl -s -m 20 http://localhost:3000 > ../jobs/out/fire-enrich.html || true
+      - run: |
+          git add jobs/out && git -c user.name=k -c user.email=k@x commit -m fire-enrich || true
+          git pull --rebase origin main || true
+          git push
