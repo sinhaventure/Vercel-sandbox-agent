@@ -15,7 +15,8 @@ jobs:
           mkdir -p jobs/out
           cd kit
           python3 scripts/engine.py start
-          python3 scripts/scrape.py "coffee shops in Patna" 25.5941 85.1376 --depth 1 > ../jobs/out/maps-kit.txt 2>&1 || true
+          python3 scripts/scrape.py "coffee shops in Patna" 25.5941 85.1376 --depth 2 --tech > ../jobs/out/maps-kit.txt 2>&1 || true
+          cp results-*.csv ../jobs/out/ 2>/dev/null || true
           python3 scripts/engine.py stop || true
       - run: |
           git config user.name kovik-bot
