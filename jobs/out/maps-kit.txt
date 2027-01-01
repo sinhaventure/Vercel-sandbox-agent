@@ -1,0 +1,13 @@
+    • coffee shops in Patna
+▶ Creating job: 1 keyword(s) @ 25.5941,85.1376 depth=1
+  job id: c0db3950-4319-4f8e-a218-950fa2ebe122
+▶ Polling (up to ~12 min)…
+  status: working    (attempt 1, keyword 1/1, 0 places, 0%)  status: working    (attempt 2, keyword 1/1, 0 places, 0%)  status: working    (attempt 3, keyword 1/1, 0 places, 0%)  status: working    (attempt 4, keyword 1/1, 0 places, 0%)  status: working    (attempt 5, keyword 1/1, 0 places, 0%)  status: working    (attempt 6, keyword 1/1, 0 places, 0%)  status: working    (attempt 7, keyword 1/1, 0 places, 0%)  status: working    (attempt 8, keyword 1/1, 0 places, 0%)  status: working    (attempt 9, keyword 1/1, 0 places, 0%)  status: working    (attempt 10, keyword 1/1, 0 places, 0%)  status: working    (attempt 11, keyword 1/1, 20 places, 100%)  status: ok         (attempt 12)
+✓ Done — 20 businesses (fields: title, phone, emails, website, category, address, review_rating, review_count, then instagram, facebook, linkedin, tiktok, youtube, x).
+▶ Emails: checking each business website (homepage, then contact and about pages, 16 at a time)…
+  emails: 1/10 checked  emails: 2/10 checked  emails: 3/10 checked  emails: 4/10 checked  emails: 5/10 checked  emails: 6/10 checked  emails: 7/10 checked  emails: 8/10 checked  emails: 9/10 checked  emails: 10/10 checked
+  emails found for 2/20 businesses (10%)
+▶ Finding socials (Instagram / Facebook / LinkedIn / TikTok / YouTube / X) on each website (homepage, then contact and about pages)…
+  socials: 1/10 checked  socials: 2/10 checked  socials: 3/10 checked  socials: 4/10 checked  socials: 5/10 checked  socials: 6/10 checked  socials: 7/10 checked  socials: 8/10 checked  socials: 9/10 checked  socials: 10/10 checked
+  socials found for 5/20 businesses
+  saved → /home/runner/work/Vercel-sandbox-agent/Vercel-sandbox-agent/kit/results-c0db3950.csv  (opens in Excel or Google Sheets)
