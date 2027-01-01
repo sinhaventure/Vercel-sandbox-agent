@@ -1,0 +1,18 @@
+name: Kovik clay n8n
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  clay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git clone --depth 1 https://github.com/open-compliance-labs/clay-alternative-n8n-b2b-lead-enrichment-2026.git cn
+          mkdir -p jobs/out
+          find cn -name "*.json" | head -20 > jobs/out/clay-files.txt
+          cat cn/README.md > jobs/out/clay-readme.txt 2>/dev/null || true
+      - run: |
+          git add jobs/out && git -c user.name=k -c user.email=k@x commit -m clay-n8n || true
+          git pull --rebase origin main || true
+          git push
