@@ -12,6 +12,8 @@ jobs:
           echo "dentist in Patna" > /tmp/q.txt
           docker run --rm -v /tmp/q.txt:/queries.txt:ro -v $PWD/jobs/out:/out gosom/google-maps-scraper -input /queries.txt -results /out/gosom.csv -depth 1 -exit-on-inactivity 2m || true
       - run: |
+          git config user.name kovik-bot
+          git config user.email bot@users.noreply.github.com
           git add jobs/out
           git commit -m "gosom output" || true
           git push
