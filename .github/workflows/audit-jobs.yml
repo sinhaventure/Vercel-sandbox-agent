@@ -1,0 +1,31 @@
+name: Kovik audit jobs
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 2 * * *"   # 8:00 IST daily
+
+permissions:
+  contents: write
+
+jobs:
+  contacts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install scraper
+        run: |
+          git clone --depth 1 https://github.com/omkarcloud/website-email-contact-scraper.git scraper
+          pip install -r scraper/requirements.txt
+      - name: Run jobs
+        run: python jobs/run_jobs.py
+      - name: Commit results
+        run: |
+          git config user.name "kovik-audit-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add jobs/out
+          git commit -m "audit jobs: update results" || echo "no change"
+          git push
