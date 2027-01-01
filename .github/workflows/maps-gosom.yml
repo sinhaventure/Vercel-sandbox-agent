@@ -1,0 +1,17 @@
+name: Kovik gosom maps
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  gosom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p jobs/out
+          echo "dentist in Patna" > /tmp/q.txt
+          docker run --rm -v /tmp/q.txt:/queries.txt:ro -v $PWD/jobs/out:/out gosom/google-maps-scraper -input /queries.txt -results /out/gosom.csv -depth 1 -exit-on-inactivity 2m || true
+      - run: |
+          git add jobs/out
+          git commit -m "gosom output" || true
+          git push
