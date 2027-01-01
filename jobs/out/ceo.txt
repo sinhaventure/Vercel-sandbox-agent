@@ -1,91 +1,25 @@
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
-  warnings.warn(message, FutureWarning)
-/home/runner/work/Vercel-sandbox-agent/Vercel-sandbox-agent/cf/standalone_ceo_finder.py:35: FutureWarning: 
-
-All support for the `google.generativeai` package has ended. It will no longer be receiving 
-updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
-See README for more details:
-
-https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
-
-  import google.generativeai as genai
-Searching for CEO of: 'Apollo Dental Care'
-Using SearXNG at: https://searx.be
-Using LLM Provider: groq
-Using Specific LLM Model: openai/gpt-oss-120b
-2027-01-01 19:16:50,811 - INFO - CEOFinder initialized with SearXNG URL: https://searx.be, LLM Provider: groq, Model: openai/gpt-oss-120b
-2027-01-01 19:16:50,812 - INFO - Searching for CEO related to: 'Apollo Dental Care'
-2027-01-01 19:16:50,812 - INFO - --- Running Query 1/7: "Apollo Dental Care" CEO official name ---
-2027-01-01 19:16:50,812 - INFO - SearXNGClient initialized with base URL: https://searx.be
-2027-01-01 19:16:51,269 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:51,269 - WARNING - SearXNG search error for '"Apollo Dental Care" CEO official name' on attempt 1: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:51,269 - INFO - Retrying SearXNG search after 1.00s...
-2027-01-01 19:16:52,324 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:52,324 - WARNING - SearXNG search error for '"Apollo Dental Care" CEO official name' on attempt 2: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:52,324 - ERROR - SearXNG search failed permanently for '"Apollo Dental Care" CEO official name': SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:52,325 - ERROR - No results or error for query: "Apollo Dental Care" CEO official name. Error: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:54,939 - INFO - --- Running Query 2/7: Who is the CEO of "Apollo Dental Care" company ---
-2027-01-01 19:16:54,940 - INFO - SearXNGClient initialized with base URL: https://searx.be
-2027-01-01 19:16:55,115 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:55,115 - WARNING - SearXNG search error for 'Who is the CEO of "Apollo Dental Care" company' on attempt 1: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:55,115 - INFO - Retrying SearXNG search after 1.00s...
-2027-01-01 19:16:56,171 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:56,171 - WARNING - SearXNG search error for 'Who is the CEO of "Apollo Dental Care" company' on attempt 2: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:56,171 - ERROR - SearXNG search failed permanently for 'Who is the CEO of "Apollo Dental Care" company': SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:56,172 - ERROR - No results or error for query: Who is the CEO of "Apollo Dental Care" company. Error: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:58,756 - INFO - --- Running Query 3/7: "Apollo Dental Care" executive leadership team ---
-2027-01-01 19:16:58,756 - INFO - SearXNGClient initialized with base URL: https://searx.be
-2027-01-01 19:16:58,928 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:58,928 - WARNING - SearXNG search error for '"Apollo Dental Care" executive leadership team' on attempt 1: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:58,928 - INFO - Retrying SearXNG search after 1.00s...
-2027-01-01 19:16:59,984 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:59,984 - WARNING - SearXNG search error for '"Apollo Dental Care" executive leadership team' on attempt 2: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:59,984 - ERROR - SearXNG search failed permanently for '"Apollo Dental Care" executive leadership team': SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:16:59,985 - ERROR - No results or error for query: "Apollo Dental Care" executive leadership team. Error: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:02,726 - INFO - --- Running Query 4/7: "Apollo Dental Care" founder OR president OR owner ---
-2027-01-01 19:17:02,726 - INFO - SearXNGClient initialized with base URL: https://searx.be
-2027-01-01 19:17:02,904 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:02,904 - WARNING - SearXNG search error for '"Apollo Dental Care" founder OR president OR owner' on attempt 1: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:02,904 - INFO - Retrying SearXNG search after 1.00s...
-2027-01-01 19:17:03,970 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:03,970 - WARNING - SearXNG search error for '"Apollo Dental Care" founder OR president OR owner' on attempt 2: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:03,970 - ERROR - SearXNG search failed permanently for '"Apollo Dental Care" founder OR president OR owner': SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:03,971 - ERROR - No results or error for query: "Apollo Dental Care" founder OR president OR owner. Error: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:06,466 - INFO - --- Running Query 5/7: site:linkedin.com/in "CEO" "Apollo Dental Care" ---
-2027-01-01 19:17:06,466 - INFO - SearXNGClient initialized with base URL: https://searx.be
-2027-01-01 19:17:06,643 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:06,644 - WARNING - SearXNG search error for 'site:linkedin.com/in "CEO" "Apollo Dental Care"' on attempt 1: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:06,644 - INFO - Retrying SearXNG search after 1.00s...
-2027-01-01 19:17:07,699 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:07,700 - WARNING - SearXNG search error for 'site:linkedin.com/in "CEO" "Apollo Dental Care"' on attempt 2: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:07,700 - ERROR - SearXNG search failed permanently for 'site:linkedin.com/in "CEO" "Apollo Dental Care"': SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:07,700 - ERROR - No results or error for query: site:linkedin.com/in "CEO" "Apollo Dental Care". Error: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:09,724 - INFO - --- Running Query 6/7: Apollo Dental Care CEO ---
-2027-01-01 19:17:09,724 - INFO - SearXNGClient initialized with base URL: https://searx.be
-2027-01-01 19:17:09,896 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:09,896 - WARNING - SearXNG search error for 'Apollo Dental Care CEO' on attempt 1: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:09,896 - INFO - Retrying SearXNG search after 1.00s...
-2027-01-01 19:17:10,954 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:10,955 - WARNING - SearXNG search error for 'Apollo Dental Care CEO' on attempt 2: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:10,955 - ERROR - SearXNG search failed permanently for 'Apollo Dental Care CEO': SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:10,955 - ERROR - No results or error for query: Apollo Dental Care CEO. Error: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:12,854 - INFO - --- Running Query 7/7: Owner of Apollo Dental Care ---
-2027-01-01 19:17:12,855 - INFO - SearXNGClient initialized with base URL: https://searx.be
-2027-01-01 19:17:13,029 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:13,029 - WARNING - SearXNG search error for 'Owner of Apollo Dental Care' on attempt 1: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:13,029 - INFO - Retrying SearXNG search after 1.00s...
-2027-01-01 19:17:14,085 - ERROR - SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:14,085 - WARNING - SearXNG search error for 'Owner of Apollo Dental Care' on attempt 2: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:14,085 - ERROR - SearXNG search failed permanently for 'Owner of Apollo Dental Care': SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:14,086 - ERROR - No results or error for query: Owner of Apollo Dental Care. Error: SearXNG request failed page 1: Expecting value: line 1 column 1 (char 0)
-2027-01-01 19:17:14,086 - WARNING - No definitive CEO name found for 'Apollo Dental Care' after trying all queries.
-
---- Result ---
-{
-  "ceo_name": null,
-  "source_model": null
-}
-
-Extracted CEO Name: Not Found
-Source Model Used: None
-Total execution time: 23.27 seconds
+Traceback (most recent call last):
+  File "/home/runner/work/Vercel-sandbox-agent/Vercel-sandbox-agent/jobs/ceo_tavily.py", line 6, in <module>
+    t=P('https://api.tavily.com/search',{'query':q,'max_results':5},{'X-Tavily-Access-Mode':'keyless'})
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Vercel-sandbox-agent/Vercel-sandbox-agent/jobs/ceo_tavily.py", line 5, in P
+    return json.loads(u.urlopen(r,timeout=40).read())
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 525, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 634, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 563, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
