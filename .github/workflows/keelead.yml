@@ -1,0 +1,23 @@
+name: Kovik keelead
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  keelead:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          git clone --depth 1 https://github.com/Atum246/keelead.git kl
+          mkdir -p jobs/out
+          cd kl && npm install --no-audit --no-fund
+          npx prisma db push && npx tsx prisma/seed.ts
+          (npm run dev > ../jobs/out/keelead.txt 2>&1 &) ; sleep 40
+          curl -s -m 20 http://localhost:3000 > ../jobs/out/keelead.html || true
+      - run: |
+          git add jobs/out && git -c user.name=k -c user.email=k@x commit -m keelead || true
+          git pull --rebase origin main || true
+          git push
