@@ -1,0 +1,23 @@
+name: Kovik maps kit
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          git clone --depth 1 https://github.com/Mahanaicoach/google-maps-scraper-kit.git kit
+          mkdir -p jobs/out
+          cd kit
+          python3 scripts/engine.py start
+          python3 scripts/scrape.py "coffee shops in Patna" 25.5941 85.1376 --depth 1 > ../jobs/out/maps-kit.txt 2>&1 || true
+          python3 scripts/engine.py stop || true
+      - run: |
+          git add jobs/out
+          git commit -m "maps kit output" || true
+          git push
