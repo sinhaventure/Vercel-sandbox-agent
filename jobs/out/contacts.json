@@ -1,0 +1,357 @@
+[
+ [
+  {
+   "domain": "example.com",
+   "title": "Example Domain",
+   "description": null,
+   "contact_page": null,
+   "emails": [],
+   "phones": [],
+   "linkedins": [],
+   "twitters": [],
+   "instagrams": [],
+   "facebooks": [],
+   "youtubes": [],
+   "tiktoks": [],
+   "pinterests": [],
+   "discords": [],
+   "snapchats": [],
+   "threads": [],
+   "telegrams": [],
+   "reddits": [],
+   "whatsapps": [],
+   "githubs": [],
+   "blueskys": [],
+   "mediums": [],
+   "calendlys": [],
+   "technologies": [
+    {
+     "name": "Cloudflare",
+     "versions": [],
+     "categories": [
+      "CDN"
+     ]
+    }
+   ],
+   "error": null
+  }
+ ],
+ [
+  {
+   "domain": "stripe.com",
+   "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+   "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+   "contact_page": "https://stripe.com/contact/sales",
+   "emails": [
+    {
+     "value": "sales@stripe.com",
+     "sources": [
+      "https://stripe.com/blog/introducing-stripe-vault",
+      "https://stripe.com/blog",
+      "https://stripe.com/newsroom/news/stripe-openai-instant-checkout"
+     ],
+     "is_likely_official": true
+    }
+   ],
+   "phones": [
+    {
+     "value": "+18889262289",
+     "sources": [
+      "https://stripe.com/",
+      "https://stripe.com/blog/introducing-stripe-vault",
+      "https://stripe.com/blog",
+      "https://stripe.com/careers",
+      "https://stripe.com/newsroom/news/stripe-openai-instant-checkout"
+     ],
+     "is_likely_official": true
+    }
+   ],
+   "linkedins": [
+    {
+     "value": "https://www.linkedin.com/company/stripe",
+     "sources": [
+      "https://stripe.com/"
+     ],
+     "is_likely_official": true
+    },
+    {
+     "value": "https://www.linkedin.com/in/kevinmiller",
+     "sources": [
+      "https://stripe.com/blog/introducing-stripe-vault",
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/jesse-carey",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/johnpaulfarmer",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/samuelbakouch",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/nicholass",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/maiaj",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/rosegracejohnson",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/peterjameswalker",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/matthew-kemelhar-69058723",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/jackson-young",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/aakash-sahney-94017114",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/jefftitterton",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/carolliangce",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/kevin-ho",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/reed-trevelyan-42247b168",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/erichrentz",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/dkomlen",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/jimmy-morzaria-3849a150",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/surajnarkhede",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/franjryan",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://www.linkedin.com/in/fergal-madigan-29927941",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    }
+   ],
+   "twitters": [
+    {
+     "value": "https://x.com/stripe",
+     "sources": [
+      "https://stripe.com/",
+      "https://stripe.com/blog/introducing-stripe-vault",
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": true
+    },
+    {
+     "value": "https://x.com/gaybrick",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://x.com/jihuang_",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    },
+    {
+     "value": "https://x.com/MeredithNeyrand",
+     "sources": [
+      "https://stripe.com/blog"
+     ],
+     "is_likely_official": false
+    }
+   ],
+   "instagrams": [
+    {
+     "value": "https://www.instagram.com/stripehq",
+     "sources": [
+      "https://stripe.com/"
+     ],
+     "is_likely_official": true
+    }
+   ],
+   "facebooks": [
+    {
+     "value": "https://www.facebook.com/StripeHQ",
+     "sources": [
+      "https://stripe.com/"
+     ],
+     "is_likely_official": true
+    }
+   ],
+   "youtubes": [
+    {
+     "value": "https://www.youtube.com/@stripe",
+     "sources": [
+      "https://stripe.com/"
+     ],
+     "is_likely_official": true
+    },
+    {
+     "value": "https://www.youtube.com/@StripeDev",
+     "sources": [
+      "https://stripe.com/"
+     ],
+     "is_likely_official": false
+    }
+   ],
+   "tiktoks": [],
+   "pinterests": [],
+   "discords": [],
+   "snapchats": [],
+   "threads": [],
+   "telegrams": [],
+   "reddits": [],
+   "whatsapps": [],
+   "githubs": [
+    {
+     "value": "https://github.com/stripe",
+     "sources": [
+      "https://stripe.com/"
+     ],
+     "is_likely_official": true
+    },
+    {
+     "value": "https://github.com/stripe-samples",
+     "sources": [
+      "https://stripe.com/blog/introducing-stripe-vault",
+      "https://stripe.com/blog",
+      "https://stripe.com/newsroom/news/stripe-openai-instant-checkout"
+     ],
+     "is_likely_official": false
+    }
+   ],
+   "blueskys": [],
+   "mediums": [],
+   "calendlys": [],
+   "technologies": [
+    {
+     "name": "Bootstrap",
+     "versions": [
+      "7"
+     ],
+     "categories": [
+      "UI frameworks"
+     ]
+    },
+    {
+     "name": "Cart Functionality",
+     "versions": [],
+     "categories": [
+      "Ecommerce"
+     ]
+    },
+    {
+     "name": "Nginx",
+     "versions": [],
+     "categories": [
+      "Web servers",
+      "Reverse proxies"
+     ]
+    },
+    {
+     "name": "jQuery",
+     "versions": [],
+     "categories": [
+      "JavaScript libraries"
+     ]
+    }
+   ],
+   "error": null
+  }
+ ]
+]
