@@ -1,0 +1,22 @@
+name: Kovik openprospector
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  prospector:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          git clone --depth 1 https://github.com/clawnify/OpenProspector.git op
+          mkdir -p jobs/out
+          cd op && npm i -g pnpm && pnpm install --frozen-lockfile
+          (pnpm dev > ../jobs/out/openprospector.txt 2>&1 &) ; sleep 30
+          curl -s -m 20 http://localhost:8789 > ../jobs/out/openprospector-api.txt || true
+      - run: |
+          git add jobs/out && git -c user.name=k -c user.email=k@x commit -m openprospector || true
+          git pull --rebase origin main || true
+          git push
