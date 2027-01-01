@@ -1,0 +1,22 @@
+name: Kovik maps leads
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  leads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          git clone --depth 1 https://github.com/KING-OF-FLAME/google-maps-lead-scraper.git kl
+          pip install -r kl/requirements.txt
+          python -m playwright install chromium
+          mkdir -p jobs/out
+          cd kl && python maps_leads.py "dentist" --location "Patna" --max 10 > ../jobs/out/maps-lead.txt 2>&1 || true
+      - run: |
+          git add jobs/out
+          git commit -m "maps lead output" || true
+          git push
