@@ -42,7 +42,7 @@
         "https://example.com/"
       ],
       "robotsSkippedUrls": [],
-      "elapsedSecs": 0.838,
+      "elapsedSecs": 0.834,
       "error": null
     },
     {
@@ -103,15 +103,15 @@
         "dnsTxtTechSignals": [
           "google-site-verification",
           "linear-domain-verification",
-          "microsoft-domain-verification",
-          "postman-domain-verification",
-          "openai-domain-verification",
-          "notion-domain-verification",
           "docusign-verification",
-          "atlassian-domain-verification",
-          "apple-domain-verification",
+          "stripe-verification",
+          "openai-domain-verification",
+          "postman-domain-verification",
+          "microsoft-domain-verification",
+          "notion-domain-verification",
           "facebook-domain-verification",
-          "stripe-verification"
+          "apple-domain-verification",
+          "atlassian-domain-verification"
         ]
       },
       "buyingSignals": {
@@ -132,7 +132,7 @@
         "https://stripe.com/llms.txt"
       ],
       "robotsSkippedUrls": [],
-      "elapsedSecs": 1.253,
+      "elapsedSecs": 1.248,
       "error": null
     }
   ],
